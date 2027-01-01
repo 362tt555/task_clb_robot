@@ -1,0 +1,9 @@
+float64[] target_positions
+float64 velocity_scaling
+float64 acceleration_scaling
+---
+bool success
+string message
+---
+float64[] current_positions
+float64 progress

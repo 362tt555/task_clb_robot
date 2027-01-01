@@ -1,0 +1,20 @@
+-- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+ - /opt/ros/jazzy/bin/ament_cpplint --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml
+
+Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include' argument
+
+Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include/task_clb_hardware/task_clb_hardware.hpp
+
+Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src' argument
+
+Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src/task_clb_hardware.cpp
+
+Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test' argument
+
+Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test/test_task_clb_hardware.cpp
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml'

@@ -1,0 +1,36 @@
+{
+  "type_description_msg": {
+    "type_description": {
+      "type_name": "base_interfaces/action/Motion_Feedback",
+      "fields": [
+        {
+          "name": "current_positions",
+          "type": {
+            "type_id": 155,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        },
+        {
+          "name": "progress",
+          "type": {
+            "type_id": 11,
+            "capacity": 0,
+            "string_capacity": 0,
+            "nested_type_name": ""
+          },
+          "default_value": ""
+        }
+      ]
+    },
+    "referenced_type_descriptions": []
+  },
+  "type_hashes": [
+    {
+      "type_name": "base_interfaces/action/Motion_Feedback",
+      "hash_string": "RIHS01_07cd33a5e89f00e8a8ed2c34b9615a1ee36b0221f5f74fc76a517fb9f7da0fa8"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+-- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+ - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml
+
+File 'package.xml' is valid
+
+File 'task_clb_hardware.xml' is valid
+
+No problems found
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml'

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="task_clb_hardware.uncrustify"
+  tests="3"
+  failures="0"
+  errors="0"
+  time="0.005"
+>
+  <testcase
+    name="include/task_clb_hardware/task_clb_hardware.hpp"
+    classname="task_clb_hardware.uncrustify"/>
+  <testcase
+    name="src/task_clb_hardware.cpp"
+    classname="task_clb_hardware.uncrustify"/>
+  <testcase
+    name="test/test_task_clb_hardware.cpp"
+    classname="task_clb_hardware.uncrustify"/>
+  <system-out>Checked files:
+* include/task_clb_hardware/task_clb_hardware.hpp
+* src/task_clb_hardware.cpp
+* test/test_task_clb_hardware.cpp</system-out>
+</testsuite>

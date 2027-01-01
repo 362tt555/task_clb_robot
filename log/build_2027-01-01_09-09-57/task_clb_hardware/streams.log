@@ -1,0 +1,73 @@
+[0.005s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware
+[0.015s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.139s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.144s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.161s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.166s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.173s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.181s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.219s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.219s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.253s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.287s] -- Found hardware_interface: 4.50.0 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[0.413s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.481s] -- Found gmock sources under '/opt/ros/jazzy/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[0.486s] -- Found ament_cmake_gtest: 2.5.7 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[0.487s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[0.491s] -- Added test 'copyright' to check source files copyright and LICENSE
+[0.491s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.491s] -- Configured cppcheck include dirs: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include
+[0.492s] -- Configured cppcheck exclude dirs and/or files: 
+[0.492s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[0.492s] -- Configured cpplint exclude dirs and/or files: 
+[0.493s] -- Added test 'lint_cmake' to check CMake code style
+[0.493s] -- Added test 'uncrustify' to check C / C++ code style
+[0.493s] -- Configured uncrustify additional arguments: 
+[0.494s] -- Added test 'xmllint' to check XML markup files
+[0.496s] -- Configuring done (0.5s)
+[0.519s] -- Generating done (0.0s)
+[0.523s] -- Build files have been written to: /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware
+[0.531s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware
+[0.531s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware -- -j24 -l24
+[0.563s] [ 11%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/jazzy/src/gtest_vendor/src/gtest-all.cc.o[0m
+[0.563s] [ 33%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[0.563s] [ 33%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[0.563s] [ 44%] [32mBuilding CXX object CMakeFiles/task_clb_hardware.dir/src/task_clb_hardware.cpp.o[0m
+[1.291s] [ 55%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[1.426s] [ 55%] Built target gmock_main
+[3.640s] [ 66%] [32m[1mLinking CXX shared library libtask_clb_hardware.so[0m
+[3.761s] [ 66%] Built target task_clb_hardware
+[6.624s] [ 77%] [32m[1mLinking CXX static library libgmock.a[0m
+[6.691s] [ 77%] Built target gmock
+[6.703s] [ 88%] [32mBuilding CXX object CMakeFiles/test_task_clb_hardware.dir/test/test_task_clb_hardware.cpp.o[0m
+[9.243s] [100%] [32m[1mLinking CXX executable test_task_clb_hardware[0m
+[9.384s] [100%] Built target test_task_clb_hardware
+[9.391s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware -- -j24 -l24
+[9.398s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware
+[9.402s] -- Install configuration: "RelWithDebInfo"
+[9.402s] -- Execute custom install script
+[9.402s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware//task_clb_hardware.xml
+[9.407s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/lib/libtask_clb_hardware.so
+[9.412s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/include/task_clb_hardware/task_clb_hardware.hpp
+[9.416s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/library_path.sh
+[9.421s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/library_path.dsv
+[9.425s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/package_run_dependencies/task_clb_hardware
+[9.429s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/parent_prefix_path/task_clb_hardware
+[9.434s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/ament_prefix_path.sh
+[9.438s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/ament_prefix_path.dsv
+[9.444s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/path.sh
+[9.449s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/path.dsv
+[9.453s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.bash
+[9.458s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.sh
+[9.462s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.zsh
+[9.467s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.dsv
+[9.471s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/package.dsv
+[9.476s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/packages/task_clb_hardware
+[9.480s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/task_clb_hardware
+[9.484s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.488s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[9.493s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.497s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/task_clb_hardwareConfig.cmake
+[9.501s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/task_clb_hardwareConfig-version.cmake
+[9.506s] -- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/package.xml
+[9.511s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware

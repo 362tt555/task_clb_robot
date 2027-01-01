@@ -1,0 +1,9 @@
+<library path="task_clb_hardware">
+  <class name="task_clb_hardware/HardWare"
+         type="task_clb_hardware::HardWare"
+         base_class_type="hardware_interface::SystemInterface">
+    <description>
+      ros2_control hardware interface.
+    </description>
+  </class>
+</library>

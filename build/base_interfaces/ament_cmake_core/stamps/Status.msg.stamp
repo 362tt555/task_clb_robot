@@ -1,0 +1,3 @@
+bool system_ready
+bool motion_active
+string status_message

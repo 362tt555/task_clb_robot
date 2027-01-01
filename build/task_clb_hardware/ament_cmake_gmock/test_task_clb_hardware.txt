@@ -1,0 +1,29 @@
+-- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware':
+ - /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_task_clb_hardware --gtest_output=xml:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml
+
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TestHardWare
+[ RUN      ] TestHardWare.load_task_clb_hardware_2dof
+[INFO] [1798765922.426883875] [test_node]: Loading hardware 'HardWare2dof' 
+[INFO] [1798765922.427205991] [test_node]: Loaded hardware 'HardWare2dof' from plugin 'task_clb_hardware/HardWare'
+[INFO] [1798765922.427254857] [test_node]: Initialize hardware 'HardWare2dof' 
+[WARN] [1798765922.427261702] [test_node.hardware_component.system.HardWare2dof]: Executor is not available during hardware component initialization for 'HardWare2dof'. Skipping node creation!
+[INFO] [1798765922.427280226] [test_node]: Successful initialization of hardware 'HardWare2dof'
+[WARN] [1798765922.427304522] [pal_statistics]: Unable to register entity state_interface.joint2/position in ros2_control, as the registry is not found. Try initializing it!
+[WARN] [1798765922.427308483] [pal_statistics]: Unable to register entity state_interface.joint1/position in ros2_control, as the registry is not found. Try initializing it!
+[WARN] [1798765922.427316278] [pal_statistics]: Unable to register entity command_interface.joint2/position in ros2_control, as the registry is not found. Try initializing it!
+[WARN] [1798765922.427318619] [pal_statistics]: Unable to register entity command_interface.joint2/position.is_limited in ros2_control, as the registry is not found. Try initializing it!
+[WARN] [1798765922.427320987] [pal_statistics]: Unable to register entity command_interface.joint1/position in ros2_control, as the registry is not found. Try initializing it!
+[WARN] [1798765922.427322670] [pal_statistics]: Unable to register entity command_interface.joint1/position.is_limited in ros2_control, as the registry is not found. Try initializing it!
+[       OK ] TestHardWare.load_task_clb_hardware_2dof (13 ms)
+[----------] 1 test from TestHardWare (13 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (13 ms total)
+[  PASSED  ] 1 test.
+
+
+-- run_test.py: return code 0
+-- run_test.py: inject classname prefix into gtest result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml'
+-- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml'

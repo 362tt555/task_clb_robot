@@ -1,0 +1,40 @@
+[0.007s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/launch_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ghsa/Desktop/task_clb_robot/build/launch_bringup -- -j24 -l24
+[0.026s] -- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.173s] -- Found rclcpp: 28.1.23 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.199s] -- Found rosidl_generator_c: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.207s] -- Found rosidl_generator_cpp: 4.6.10 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.217s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.227s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.269s] -- Found rmw_implementation_cmake: 7.3.4 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.271s] -- Found rmw_fastrtps_cpp: 8.4.5 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.325s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.339s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.354s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.415s] -- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[0.474s] -- Added test 'lint_cmake' to check CMake code style
+[0.475s] -- Added test 'xmllint' to check XML markup files
+[0.475s] -- Configuring done (0.5s)
+[0.478s] -- Generating done (0.0s)
+[0.479s] -- Build files have been written to: /home/ghsa/Desktop/task_clb_robot/build/launch_bringup
+[0.496s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/launch_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ghsa/Desktop/task_clb_robot/build/launch_bringup -- -j24 -l24
+[0.501s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/launch_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ghsa/Desktop/task_clb_robot/build/launch_bringup
+[0.505s] -- Install configuration: ""
+[0.505s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup//launch
+[0.505s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup//config
+[0.505s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup//scripts
+[0.505s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/ament_index/resource_index/package_run_dependencies/launch_bringup
+[0.506s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/ament_index/resource_index/parent_prefix_path/launch_bringup
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/ament_prefix_path.sh
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/ament_prefix_path.dsv
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/path.sh
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/path.dsv
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.bash
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.sh
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.zsh
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.dsv
+[0.506s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/package.dsv
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/ament_index/resource_index/packages/launch_bringup
+[0.506s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/cmake/launch_bringupConfig.cmake
+[0.507s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/cmake/launch_bringupConfig-version.cmake
+[0.507s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/package.xml
+[0.507s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/launch_bringup' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ghsa/Desktop/task_clb_robot/build/launch_bringup

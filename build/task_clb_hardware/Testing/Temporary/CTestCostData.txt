@@ -1,0 +1,8 @@
+test_task_clb_hardware 2 0.0966202
+copyright 2 0.0921
+cppcheck 2 0.0495549
+cpplint 2 0.059936
+lint_cmake 2 0.0474865
+uncrustify 1 0.101507
+xmllint 2 0.423495
+---

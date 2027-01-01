@@ -1,0 +1,26 @@
+-- Found ament_cmake: 2.5.7 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found ament_lint_auto: 0.17.5 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.3s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/ghsa/Desktop/task_clb_robot/build/launch_bringup
+-- Install configuration: ""
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/launch
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/config
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/scripts
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/ament_index/resource_index/package_run_dependencies/launch_bringup
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/ament_index/resource_index/parent_prefix_path/launch_bringup
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/ament_prefix_path.sh
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/ament_prefix_path.dsv
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/path.sh
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/environment/path.dsv
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.bash
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.sh
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.zsh
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/local_setup.dsv
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/package.dsv
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/ament_index/resource_index/packages/launch_bringup
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/cmake/launch_bringupConfig.cmake
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/cmake/launch_bringupConfig-version.cmake
+-- Installing: /home/ghsa/Desktop/task_clb_robot/install/launch_bringup/share/launch_bringup/package.xml

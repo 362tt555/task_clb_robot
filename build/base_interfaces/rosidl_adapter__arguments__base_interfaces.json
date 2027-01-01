@@ -1,0 +1,9 @@
+{
+  "package_name": "base_interfaces",
+  "non_idl_tuples": [
+    "/home/ghsa/Desktop/task_clb_robot/src/base_interfaces:msg/State.msg",
+    "/home/ghsa/Desktop/task_clb_robot/src/base_interfaces:msg/Status.msg",
+    "/home/ghsa/Desktop/task_clb_robot/src/base_interfaces:srv/Mode.srv",
+    "/home/ghsa/Desktop/task_clb_robot/src/base_interfaces:action/Motion.action"
+  ]
+}

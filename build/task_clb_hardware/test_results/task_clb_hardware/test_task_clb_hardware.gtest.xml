@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites tests="1" failures="0" disabled="0" errors="0" time="0.013" timestamp="2027-01-01T09:12:02.415" name="AllTests">
+  <testsuite name="TestHardWare" tests="1" failures="0" disabled="0" skipped="0" errors="0" time="0.013" timestamp="2027-01-01T09:12:02.415">
+    <testcase name="load_task_clb_hardware_2dof" file="/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test/test_task_clb_hardware.cpp" line="55" status="run" result="completed" time="0.013" timestamp="2027-01-01T09:12:02.415" classname="task_clb_hardware.TestHardWare" />
+  </testsuite>
+</testsuites>

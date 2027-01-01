@@ -1,0 +1,33 @@
+[ 55%] Built target gmock
+[ 55%] Built target gmock_main
+[ 66%] [32mBuilding CXX object CMakeFiles/task_clb_hardware.dir/src/task_clb_hardware.cpp.o[0m
+[ 77%] [32m[1mLinking CXX shared library libtask_clb_hardware.so[0m
+[ 77%] Built target task_clb_hardware
+[ 88%] [32m[1mLinking CXX executable test_task_clb_hardware[0m
+[100%] Built target test_task_clb_hardware
+-- Install configuration: "RelWithDebInfo"
+-- Execute custom install script
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware//task_clb_hardware.xml
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/lib/libtask_clb_hardware.so
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/include/task_clb_hardware/task_clb_hardware.hpp
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/library_path.sh
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/library_path.dsv
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/package_run_dependencies/task_clb_hardware
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/parent_prefix_path/task_clb_hardware
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/path.sh
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/environment/path.dsv
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.bash
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.sh
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.zsh
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/local_setup.dsv
+-- Symlinking: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/package.dsv
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/packages/task_clb_hardware
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/task_clb_hardware
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/task_clb_hardwareConfig.cmake
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/cmake/task_clb_hardwareConfig-version.cmake
+-- Up-to-date symlink: /home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/share/task_clb_hardware/package.xml

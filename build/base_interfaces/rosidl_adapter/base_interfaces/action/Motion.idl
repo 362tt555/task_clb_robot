@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from base_interfaces/action/Motion.action
+// generated code does not contain a copyright notice
+
+
+module base_interfaces {
+  module action {
+    struct Motion_Goal {
+      sequence<double> target_positions;
+
+      double velocity_scaling;
+
+      double acceleration_scaling;
+    };
+    struct Motion_Result {
+      boolean success;
+
+      string message;
+    };
+    struct Motion_Feedback {
+      sequence<double> current_positions;
+
+      double progress;
+    };
+  };
+};

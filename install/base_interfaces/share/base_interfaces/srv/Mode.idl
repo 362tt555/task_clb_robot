@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from base_interfaces/srv/Mode.srv
+// generated code does not contain a copyright notice
+
+
+module base_interfaces {
+  module srv {
+    struct Mode_Request {
+      string mode;
+    };
+    struct Mode_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

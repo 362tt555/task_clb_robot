@@ -1,0 +1,159 @@
+[0.020s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/lib:${LD_LIBRARY_PATH} /usr/bin/ctest -C RelWithDebInfo -D ExperimentalTest --no-compress-output -V --force-new-ctest-process
+[0.026s] UpdateCTestConfiguration  from :/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini
+[0.026s] Parse Config file:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini
+[0.026s]    Site: 111
+[0.026s]    Build name: (empty)
+[0.027s]  Add coverage exclude regular expressions.
+[0.027s] Create new tag: 20270101-0112 - Experimental
+[0.027s] UpdateCTestConfiguration  from :/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini
+[0.027s] Parse Config file:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini
+[0.027s] Test project /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware
+[0.027s] Constructing a list of tests
+[0.027s] Done constructing a list of tests
+[0.027s] Updating test list for fixtures
+[0.027s] Added 0 tests to meet fixture requirements
+[0.027s] Checking test dependency graph...
+[0.027s] Checking test dependency graph end
+[0.028s] test 1
+[0.028s]     Start 1: test_task_clb_hardware
+[0.028s] 
+[0.028s] 1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_cmake_gmock/test_task_clb_hardware.txt" "--command" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_task_clb_hardware" "--gtest_output=xml:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml"
+[0.028s] 1: Working Directory: /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware
+[0.028s] 1: Test timeout computed to be: 60
+[0.074s] 1: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware':
+[0.074s] 1:  - /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_task_clb_hardware --gtest_output=xml:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml
+[0.089s] 1: [==========] Running 1 test from 1 test suite.
+[0.089s] 1: [----------] Global test environment set-up.
+[0.089s] 1: [----------] 1 test from TestHardWare
+[0.089s] 1: [ RUN      ] TestHardWare.load_task_clb_hardware_2dof
+[0.100s] 1: [INFO] [1798765922.426883875] [test_node]: Loading hardware 'HardWare2dof' 
+[0.100s] 1: [INFO] [1798765922.427205991] [test_node]: Loaded hardware 'HardWare2dof' from plugin 'task_clb_hardware/HardWare'
+[0.100s] 1: [INFO] [1798765922.427254857] [test_node]: Initialize hardware 'HardWare2dof' 
+[0.101s] 1: [WARN] [1798765922.427261702] [test_node.hardware_component.system.HardWare2dof]: Executor is not available during hardware component initialization for 'HardWare2dof'. Skipping node creation!
+[0.101s] 1: [INFO] [1798765922.427280226] [test_node]: Successful initialization of hardware 'HardWare2dof'
+[0.101s] 1: [WARN] [1798765922.427304522] [pal_statistics]: Unable to register entity state_interface.joint2/position in ros2_control, as the registry is not found. Try initializing it!
+[0.101s] 1: [WARN] [1798765922.427308483] [pal_statistics]: Unable to register entity state_interface.joint1/position in ros2_control, as the registry is not found. Try initializing it!
+[0.101s] 1: [WARN] [1798765922.427316278] [pal_statistics]: Unable to register entity command_interface.joint2/position in ros2_control, as the registry is not found. Try initializing it!
+[0.101s] 1: [WARN] [1798765922.427318619] [pal_statistics]: Unable to register entity command_interface.joint2/position.is_limited in ros2_control, as the registry is not found. Try initializing it!
+[0.101s] 1: [WARN] [1798765922.427320987] [pal_statistics]: Unable to register entity command_interface.joint1/position in ros2_control, as the registry is not found. Try initializing it!
+[0.101s] 1: [WARN] [1798765922.427322670] [pal_statistics]: Unable to register entity command_interface.joint1/position.is_limited in ros2_control, as the registry is not found. Try initializing it!
+[0.102s] 1: [       OK ] TestHardWare.load_task_clb_hardware_2dof (13 ms)
+[0.102s] 1: [----------] 1 test from TestHardWare (13 ms total)
+[0.102s] 1: 
+[0.102s] 1: [----------] Global test environment tear-down
+[0.102s] 1: [==========] 1 test from 1 test suite ran. (13 ms total)
+[0.102s] 1: [  PASSED  ] 1 test.
+[0.207s] 1: -- run_test.py: return code 0
+[0.208s] 1: -- run_test.py: inject classname prefix into gtest result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml'
+[0.208s] 1: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml'
+[0.222s] 1/7 Test #1: test_task_clb_hardware ...........   Passed    0.19 sec
+[0.222s] test 2
+[0.222s]     Start 2: copyright
+[0.222s] 
+[0.222s] 2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_copyright/copyright.txt" "--command" "/opt/ros/jazzy/bin/ament_copyright" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml"
+[0.222s] 2: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware
+[0.222s] 2: Test timeout computed to be: 200
+[0.261s] 2: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+[0.261s] 2:  - /opt/ros/jazzy/bin/ament_copyright --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml
+[0.393s] 2: No problems found, checked 3 files
+[0.401s] 2: -- run_test.py: return code 0
+[0.401s] 2: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml'
+[0.406s] 2/7 Test #2: copyright ........................   Passed    0.18 sec
+[0.406s] test 3
+[0.406s]     Start 3: cppcheck
+[0.406s] 
+[0.406s] 3: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml" "--include_dirs" "/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include"
+[0.407s] 3: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware
+[0.407s] 3: Test timeout computed to be: 300
+[0.448s] 3: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+[0.449s] 3:  - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml --include_dirs /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include
+[0.494s] 3: cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+[0.500s] 3: -- run_test.py: return code 0
+[0.500s] 3: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml'
+[0.505s] 3/7 Test #3: cppcheck .........................   Passed    0.10 sec
+[0.505s] test 4
+[0.505s]     Start 4: cpplint
+[0.505s] 
+[0.505s] 4: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_cpplint/cpplint.txt" "--command" "/opt/ros/jazzy/bin/ament_cpplint" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml"
+[0.505s] 4: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware
+[0.505s] 4: Test timeout computed to be: 120
+[0.541s] 4: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+[0.541s] 4:  - /opt/ros/jazzy/bin/ament_cpplint --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml
+[0.614s] 4: Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include' argument
+[0.614s] 4: 
+[0.614s] 4: Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include/task_clb_hardware/task_clb_hardware.hpp
+[0.614s] 4: 
+[0.614s] 4: Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src' argument
+[0.614s] 4: 
+[0.614s] 4: Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src/task_clb_hardware.cpp
+[0.614s] 4: 
+[0.614s] 4: Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test' argument
+[0.614s] 4: 
+[0.615s] 4: Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test/test_task_clb_hardware.cpp
+[0.615s] 4: 
+[0.615s] 4: No problems found
+[0.620s] 4: -- run_test.py: return code 0
+[0.620s] 4: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml'
+[0.625s] 4/7 Test #4: cpplint ..........................   Passed    0.12 sec
+[0.625s] test 5
+[0.626s]     Start 5: lint_cmake
+[0.626s] 
+[0.626s] 5: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml"
+[0.626s] 5: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware
+[0.626s] 5: Test timeout computed to be: 60
+[0.665s] 5: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+[0.665s] 5:  - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml
+[0.709s] 5: 
+[0.709s] 5: No problems found
+[0.715s] 5: -- run_test.py: return code 0
+[0.715s] 5: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml'
+[0.720s] 5/7 Test #5: lint_cmake .......................   Passed    0.09 sec
+[0.720s] test 6
+[0.720s]     Start 6: uncrustify
+[0.720s] 
+[0.720s] 6: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml"
+[0.720s] 6: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware
+[0.720s] 6: Test timeout computed to be: 60
+[0.757s] 6: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+[0.757s] 6:  - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml
+[0.810s] 6: No code style divergence in file 'include/task_clb_hardware/task_clb_hardware.hpp'
+[0.810s] 6: 
+[0.810s] 6: No code style divergence in file 'src/task_clb_hardware.cpp'
+[0.810s] 6: 
+[0.810s] 6: No code style divergence in file 'test/test_task_clb_hardware.cpp'
+[0.810s] 6: 
+[0.810s] 6: No problems found
+[0.816s] 6: -- run_test.py: return code 0
+[0.816s] 6: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml'
+[0.822s] 6/7 Test #6: uncrustify .......................   Passed    0.10 sec
+[0.822s] test 7
+[0.822s]     Start 7: xmllint
+[0.822s] 
+[0.822s] 7: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml"
+[0.822s] 7: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware
+[0.822s] 7: Test timeout computed to be: 60
+[0.856s] 7: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+[0.856s] 7:  - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml
+[1.657s] 7: File 'package.xml' is valid
+[1.657s] 7: 
+[1.657s] 7: File 'task_clb_hardware.xml' is valid
+[1.657s] 7: 
+[1.657s] 7: No problems found
+[1.664s] 7: -- run_test.py: return code 0
+[1.664s] 7: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml'
+[1.669s] 7/7 Test #7: xmllint ..........................   Passed    0.85 sec
+[1.669s] 
+[1.669s] [0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 7
+[1.669s] 
+[1.669s] Label Time Summary:
+[1.670s] copyright     =   0.18 sec*proc (1 test)
+[1.670s] cppcheck      =   0.10 sec*proc (1 test)
+[1.670s] cpplint       =   0.12 sec*proc (1 test)
+[1.670s] gmock         =   0.19 sec*proc (1 test)
+[1.670s] lint_cmake    =   0.09 sec*proc (1 test)
+[1.670s] linter        =   1.45 sec*proc (6 tests)
+[1.670s] uncrustify    =   0.10 sec*proc (1 test)
+[1.670s] xmllint       =   0.85 sec*proc (1 test)
+[1.670s] 
+[1.670s] Total Test time (real) =   1.64 sec
+[1.675s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/lib:${LD_LIBRARY_PATH} /usr/bin/ctest -C RelWithDebInfo -D ExperimentalTest --no-compress-output -V --force-new-ctest-process

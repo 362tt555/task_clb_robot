@@ -1,0 +1,264 @@
+[0.012s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/base_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ghsa/Desktop/task_clb_robot/build/base_interfaces -- -j24 -l24
+[0.056s] [  3%] Built target base_interfaces__rosidl_generator_type_description
+[0.056s] [  3%] Built target base_interfaces__rs
+[0.068s] [  3%] Built target ament_cmake_python_copy_base_interfaces
+[0.076s] [  4%] Built target base_interfaces__cpp
+[0.078s] [ 26%] Built target base_interfaces__rosidl_generator_c
+[0.102s] [ 35%] Built target base_interfaces__rosidl_typesupport_c
+[0.102s] [ 44%] Built target base_interfaces__rosidl_typesupport_introspection_c
+[0.103s] [ 53%] Built target base_interfaces__rosidl_typesupport_fastrtps_c
+[0.103s] [ 72%] Built target base_interfaces__rosidl_typesupport_introspection_cpp
+[0.103s] [ 72%] Built target base_interfaces__rosidl_typesupport_cpp
+[0.103s] [ 81%] Built target base_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.124s] [ 81%] Built target base_interfaces
+[0.144s] [ 83%] Built target base_interfaces__py
+[0.166s] [ 90%] Built target base_interfaces__rosidl_generator_py
+[0.187s] [100%] Built target base_interfaces_s__rosidl_typesupport_fastrtps_c
+[0.187s] [100%] Built target base_interfaces_s__rosidl_typesupport_c
+[0.187s] [100%] Built target base_interfaces_s__rosidl_typesupport_introspection_c
+[0.266s] running egg_info
+[0.283s] writing base_interfaces.egg-info/PKG-INFO
+[0.283s] writing dependency_links to base_interfaces.egg-info/dependency_links.txt
+[0.283s] writing top-level names to base_interfaces.egg-info/top_level.txt
+[0.344s] reading manifest file 'base_interfaces.egg-info/SOURCES.txt'
+[0.345s] writing manifest file 'base_interfaces.egg-info/SOURCES.txt'
+[0.372s] [100%] Built target ament_cmake_python_build_base_interfaces_egg
+[0.384s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/base_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/ghsa/Desktop/task_clb_robot/build/base_interfaces -- -j24 -l24
+[0.384s] Invoking command in '/home/ghsa/Desktop/task_clb_robot/build/base_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ghsa/Desktop/task_clb_robot/build/base_interfaces
+[0.392s] -- Install configuration: ""
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/ament_index/resource_index/rosidl_interfaces/base_interfaces
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/msg/State.json
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/msg/Status.json
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/srv/Mode.json
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/action/Motion.json
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/mode.h
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__functions.h
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__type_support.c
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__description.c
+[0.392s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__struct.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__functions.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__type_support.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/rosidl_generator_c__visibility_control.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/state.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/status.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__type_support.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__functions.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__functions.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__description.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__struct.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__functions.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__type_support.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__functions.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__description.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__struct.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__type_support.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__type_support.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/motion.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__struct.h
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__type_support.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__description.c
+[0.393s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__type_support.h
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__functions.c
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__functions.h
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/library_path.sh
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/library_path.dsv
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_generator_c.so
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__rosidl_typesupport_fastrtps_c.h
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__rosidl_typesupport_fastrtps_c.h
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__rosidl_typesupport_fastrtps_c.h
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__rosidl_typesupport_fastrtps_c.h
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_typesupport_fastrtps_c.so
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces
+[0.394s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__rosidl_typesupport_introspection_c.h
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__type_support.c
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__type_support.c
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__rosidl_typesupport_introspection_c.h
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__type_support.c
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__rosidl_typesupport_introspection_c.h
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__rosidl_typesupport_introspection_c.h
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__type_support.c
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_typesupport_introspection_c.so
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_typesupport_c.so
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/mode.hpp
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__builder.hpp
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__struct.hpp
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__traits.hpp
+[0.395s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__type_support.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/status.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/state.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__builder.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__type_support.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__type_support.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__struct.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__traits.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__builder.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__traits.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__struct.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/motion.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__traits.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__type_support.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__builder.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__struct.hpp
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv
+[0.396s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/dds_fastrtps
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__rosidl_typesupport_fastrtps_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/dds_fastrtps
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__rosidl_typesupport_fastrtps_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__rosidl_typesupport_fastrtps_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/dds_fastrtps
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__rosidl_typesupport_fastrtps_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__type_support.cpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/srv/detail/mode__rosidl_typesupport_introspection_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__rosidl_typesupport_introspection_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__rosidl_typesupport_introspection_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/status__type_support.cpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/msg/detail/state__type_support.cpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__rosidl_typesupport_introspection_cpp.hpp
+[0.397s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/include/base_interfaces/base_interfaces/action/detail/motion__type_support.cpp
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_typesupport_introspection_cpp.so
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_typesupport_cpp.so
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/pythonpath.sh
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/pythonpath.dsv
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces-0.0.0-py3.12.egg-info
+[0.398s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[0.398s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[0.398s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[0.398s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/_base_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/base_interfaces_s__rosidl_typesupport_c.so
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/_base_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/_base_interfaces_s.ep.rosidl_typesupport_c.c
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/__init__.py
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/srv
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/srv/_mode.py
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/srv/__init__.py
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/srv/_mode_s.c
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/msg
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/msg/_state.py
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/msg/_status_s.c
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/msg/__init__.py
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/msg/_status.py
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/msg/_state_s.c
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/base_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/base_interfaces_s__rosidl_typesupport_introspection_c.so
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/action
+[0.398s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/action/_motion_s.c
+[0.399s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/action/__init__.py
+[0.399s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/action/_motion.py
+[0.421s] Listing '/home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces'...
+[0.421s] Listing '/home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/action'...
+[0.421s] Listing '/home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/msg'...
+[0.421s] Listing '/home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/srv'...
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/base_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/base_interfaces_s__rosidl_typesupport_introspection_c.so
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/python3.12/site-packages/base_interfaces/base_interfaces_s__rosidl_typesupport_c.so
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/lib/libbase_interfaces__rosidl_generator_py.so
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/Cargo.toml
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src
+[0.424s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/srv.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/msg.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/lib.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/srv
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/srv/rmw.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/msg
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/msg/rmw.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/action
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/action/rmw.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/src/action.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/rust/build.rs
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/msg/State.idl
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/msg/Status.idl
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/srv/Mode.idl
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/action/Motion.idl
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/msg/State.msg
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/msg/Status.msg
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/srv/Mode.srv
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/action/Motion.action
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/ament_index/resource_index/package_run_dependencies/base_interfaces
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/ament_index/resource_index/parent_prefix_path/base_interfaces
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/ament_prefix_path.sh
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/ament_prefix_path.dsv
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/path.sh
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/environment/path.dsv
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/local_setup.bash
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/local_setup.sh
+[0.425s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/local_setup.zsh
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/local_setup.dsv
+[0.426s] -- Installing: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/package.dsv
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/ament_index/resource_index/packages/base_interfaces
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_generator_cExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_generator_cExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_cExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_generator_cppExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_cppExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_generator_pyExport.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/export_base_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/rosidl_cmake-extras.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.426s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[0.427s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfacesConfig.cmake
+[0.427s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/cmake/base_interfacesConfig-version.cmake
+[0.427s] -- Up-to-date: /home/ghsa/Desktop/task_clb_robot/install/base_interfaces/share/base_interfaces/package.xml
+[0.427s] Invoked command in '/home/ghsa/Desktop/task_clb_robot/build/base_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/ghsa/Desktop/task_clb_robot/build/base_interfaces

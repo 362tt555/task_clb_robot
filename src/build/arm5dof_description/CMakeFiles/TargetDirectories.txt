@@ -1,0 +1,9 @@
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/uninstall.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/arm5dof_description_uninstall.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/test.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/edit_cache.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/rebuild_cache.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/list_install_components.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/install.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/install/local.dir
+/home/ghsa/Desktop/task_clb_robot/src/build/arm5dof_description/CMakeFiles/install/strip.dir

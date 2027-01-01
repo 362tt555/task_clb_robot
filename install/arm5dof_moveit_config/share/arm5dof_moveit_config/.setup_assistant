@@ -1,0 +1,25 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: arm5dof_description
+    relative_path: arm5dof.urdf
+  srdf:
+    relative_path: config/arm5dof.srdf
+  package_settings:
+    author_name: 111
+    author_email: 1731482881@qq.com
+    generated_timestamp: 1798698081
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity
+  modified_urdf:
+    xacros:
+      - control_xacro
+  control_xacro:
+    command:
+      - position
+    state:
+      - position
+      - velocity

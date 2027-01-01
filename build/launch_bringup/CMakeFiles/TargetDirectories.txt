@@ -1,0 +1,9 @@
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/uninstall.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/launch_bringup_uninstall.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/test.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/edit_cache.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/rebuild_cache.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/list_install_components.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/install.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/install/local.dir
+/home/ghsa/Desktop/task_clb_robot/build/launch_bringup/CMakeFiles/install/strip.dir

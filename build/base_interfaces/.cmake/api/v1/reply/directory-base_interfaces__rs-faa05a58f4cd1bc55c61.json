@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "base_interfaces__rs",
+		"source" : "/home/ghsa/Desktop/task_clb_robot/build/base_interfaces/base_interfaces__rs"
+	}
+}

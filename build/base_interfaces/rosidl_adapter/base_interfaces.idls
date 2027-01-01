@@ -1,0 +1,4 @@
+/home/ghsa/Desktop/task_clb_robot/build/base_interfaces/rosidl_adapter/base_interfaces:msg/State.idl
+/home/ghsa/Desktop/task_clb_robot/build/base_interfaces/rosidl_adapter/base_interfaces:msg/Status.idl
+/home/ghsa/Desktop/task_clb_robot/build/base_interfaces/rosidl_adapter/base_interfaces:srv/Mode.idl
+/home/ghsa/Desktop/task_clb_robot/build/base_interfaces/rosidl_adapter/base_interfaces:action/Motion.idl

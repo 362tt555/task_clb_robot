@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="task_clb_hardware.xmllint"
+  tests="2"
+  errors="0"
+  failures="0"
+  time="0.756"
+>
+  <testcase
+    name="package.xml"
+    classname="task_clb_hardware.xmllint"/>
+  <testcase
+    name="task_clb_hardware.xml"
+    classname="task_clb_hardware.xmllint"/>
+  <system-out>Checked files:
+* package.xml
+* task_clb_hardware.xml</system-out>
+</testsuite>

@@ -1,0 +1,1 @@
+/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_cmake_environment_hooks/local_setup.sh

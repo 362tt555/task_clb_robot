@@ -1,0 +1,180 @@
+[0.000000] (-) TimerEvent: {}
+[0.000406] (task_clb_hardware) JobQueued: {'identifier': 'task_clb_hardware', 'dependencies': OrderedDict({'task_clb_hardware': '/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware'})}
+[0.000520] (task_clb_hardware) JobStarted: {'identifier': 'task_clb_hardware'}
+[0.019717] (task_clb_hardware) Command: {'cmd': ['/usr/bin/ctest', '-C', 'RelWithDebInfo', '-D', 'ExperimentalTest', '--no-compress-output', '-V', '--force-new-ctest-process'], 'cwd': '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'RAW_TERMINAL_COLOR_LIGHT_CYAN': '\x1b[1;36m', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'LANGUAGE': 'zh_CN:en_US:en', 'USER': 'ghsa', 'LC_TIME': 'en_US.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'TERMINAL_COLOR_USER_INPUT_DECISION': '\\e[0;35m', 'XDG_SESSION_TYPE': 'x11', 'GIT_ASKPASS': '/usr/share/code/resources/app/extensions/git/dist/askpass.sh', 'TERMINAL_COLOR_GREEN': '\\e[0;32m', 'RAW_TERMINAL_COLOR_WHITE': '\x1b[1;37m', 'RAW_TERMINAL_COLOR_GRAY': '\x1b[1;30m', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/ghsa', 'CHROME_DESKTOP': 'com.microsoft.VSCode.desktop', 'ROS_WS_CACHE_SOURCED_TIME': '0', 'OLDPWD': '/home/ghsa/Desktop/task_clb_robot', 'TERM_PROGRAM_VERSION': '1.146.0', 'DESKTOP_SESSION': 'ubuntu', 'TERMINAL_COLOR_LIGHT_GREEN': '\\e[1;32m', 'RAW_TERMINAL_COLOR_BLACK': '\x1b[0;30m', 'RAW_TERMINAL_COLOR_LIGHT_GRAY': '\x1b[0;37m', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/com.microsoft.VSCode.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SDL_IM_MODULE': 'fcitx', 'TERMINAL_COLOR_BLUE': '\\e[0;34m', 'VSCODE_GIT_ASKPASS_MAIN': '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js', 'TERMINAL_COLOR_RED': '\\e[0;31m', 'LC_MONETARY': 'en_US.UTF-8', 'VSCODE_GIT_ASKPASS_NODE': '/usr/share/code/code', 'MANAGERPID': '2643', 'PYDEVD_DISABLE_FILE_VALIDATION': '1', 'SYSTEMD_EXEC_PID': '3048', 'BUNDLED_DEBUGPY_PATH': '/home/ghsa/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/libs/debugpy', 'VSCODE_PYTHON_AUTOACTIVATE_GUARD': '1', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINAL_COLOR_LIGHT_BLUE': '\\e[1;34m', 'TERMINAL_COLOR_CYAN': '\\e[0;36m', 'RAW_TERMINAL_COLOR_BROWN': '\x1b[0;33m', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '4302', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'TERMINAL_COLOR_LIGHT_RED': '\\e[1;31m', 'RAW_TERMINAL_COLOR_PURPLE': '\x1b[0;35m', 'IM_CONFIG_PHASE': '1', 'COLCON_PREFIX_PATH': '/home/ghsa/Desktop/task_clb_robot/install', 'ROS_DISTRO': 'jazzy', 'TERMINAL_COLOR_NC': '\\e[0m', 'GTK_IM_MODULE': 'fcitx', 'TERMINAL_COLOR_LIGHT_CYAN': '\\e[1;36m', 'LOGNAME': 'ghsa', 'JOURNAL_STREAM': '9:9954', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@x11.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'RAW_TERMINAL_COLOR_LIGHT_PURPLE': '\x1b[1;35m', 'RAW_TERMINAL_COLOR_YELLOW': '\x1b[1;33m', 'TERMINAL_COLOR_USER_CONFIRMATION': '\\e[0;34m', 'USERNAME': 'ghsa', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FC_FONTATIONS': '1', 'TERMINAL_COLOR_WHITE': '\\e[1;37m', 'WINDOWPATH': '2', 'TERMINAL_COLOR_GRAY': '\\e[1;30m', 'PATH': '/home/ghsa/.local/bin:/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/ghsa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/ghsa/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/bundled/scripts/noConfigScripts:/home/ghsa/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/usr/share/code/bin/copilot-shim', 'SESSION_MANAGER': 'local/111:@/tmp/.ICE-unix/2987,unix/111:/tmp/.ICE-unix/2987', 'INVOCATION_ID': 'e7866c70759444e29eab413766631579', 'PAPERSIZE': 'letter', 'XDG_MENU_PREFIX': 'gnome-', 'LC_ADDRESS': 'en_US.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'RTW_COLOR_NOTIFY_USER': '\\e[1;33m', 'TERMINAL_COLOR_LIGHT_GRAY': '\\e[0;37m', 'TERMINAL_COLOR_BLACK': '\\e[0;30m', 'DISPLAY': ':1', 'VSCODE_DEBUGPY_ADAPTER_ENDPOINTS': '/home/ghsa/.vscode/extensions/ms-python.debugpy-2026.6.0-linux-x64/.noConfigDebugAdapterEndpoints/endpoint-4ee9dc90a9a632f4.txt', 'LANG': 'zh_CN.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'PYTHONSTARTUP': '/home/ghsa/.config/Code/User/workspaceStorage/d1910fe4c4aba03fc9f941ae969797a6/ms-python.python/pythonrc.py', 'LC_TELEPHONE': 'en_US.UTF-8', 'XMODIFIERS': '@im=fcitx', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/gdm/Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'VSCODE_GIT_IPC_HANDLE': '/run/user/1000/vscode-git-47824785f3.sock', 'TERM_PROGRAM': 'vscode', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware:/home/ghsa/Desktop/task_clb_robot/install/launch_bringup:/home/ghsa/Desktop/task_clb_robot/install/base_interfaces:/home/ghsa/Desktop/task_clb_robot/install/arm5dof_moveit_config:/home/ghsa/Desktop/task_clb_robot/install/arm5dof_description:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'en_US.UTF-8', 'TERMINAL_COLOR_BROWN': '\\e[0;33m', 'QT_ACCESSIBILITY': '1', 'RAW_TERMINAL_COLOR_GREEN': '\x1b[0;32m', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'TERMINAL_COLOR_PURPLE': '\\e[0;35m', 'LC_MEASUREMENT': 'en_US.UTF-8', 'RAW_TERMINAL_COLOR_LIGHT_GREEN': '\x1b[1;32m', 'TERMINAL_COLOR_USER_NOTICE': '\\e[1;33m', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'GJS_DEBUG_OUTPUT': 'stderr', 'LC_IDENTIFICATION': 'en_US.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'VSCODE_GIT_ASKPASS_EXTRA_ARGS': '', 'QT_IM_MODULE': 'fcitx', 'TERMINAL_COLOR_LIGHT_PURPLE': '\\e[1;35m', 'TERMINAL_COLOR_YELLOW': '\\e[1;33m', 'PWD': '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware', 'RAW_TERMINAL_COLOR_BLUE': '\x1b[0;34m', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'COPILOT_DEBUG_NONCE': '9ccda399edca83c817d447c9a9a4983b', 'RAW_TERMINAL_COLOR_RED': '\x1b[0;31m', 'CLUTTER_IM_MODULE': 'fcitx', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'en_US.UTF-8', 'LC_PAPER': 'en_US.UTF-8', 'RAW_TERMINAL_COLOR_CYAN': '\x1b[0;36m', 'RAW_TERMINAL_COLOR_LIGHT_BLUE': '\x1b[1;34m', 'RTW_COLOR_ERROR': '\\e[0;31m', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'RAW_TERMINAL_COLOR_LIGHT_RED': '\x1b[1;31m', 'CMAKE_PREFIX_PATH': '/home/ghsa/Desktop/task_clb_robot/install/task_clb_hardware:/home/ghsa/Desktop/task_clb_robot/install/launch_bringup:/home/ghsa/Desktop/task_clb_robot/install/base_interfaces:/home/ghsa/Desktop/task_clb_robot/install/arm5dof_moveit_config:/home/ghsa/Desktop/task_clb_robot/install/arm5dof_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'RAW_TERMINAL_COLOR_NC': '\x1b[0m'}), 'shell': False}
+[0.026740] (task_clb_hardware) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini\n'}
+[0.026865] (task_clb_hardware) StdoutLine: {'line': b'Parse Config file:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini\n'}
+[0.026920] (task_clb_hardware) StdoutLine: {'line': b'   Site: 111\n'}
+[0.026993] (task_clb_hardware) StdoutLine: {'line': b'   Build name: (empty)\n'}
+[0.027040] (task_clb_hardware) StdoutLine: {'line': b' Add coverage exclude regular expressions.\n'}
+[0.027085] (task_clb_hardware) StdoutLine: {'line': b'Create new tag: 20270101-0112 - Experimental\n'}
+[0.027129] (task_clb_hardware) StdoutLine: {'line': b'UpdateCTestConfiguration  from :/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini\n'}
+[0.027173] (task_clb_hardware) StdoutLine: {'line': b'Parse Config file:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/CTestConfiguration.ini\n'}
+[0.027218] (task_clb_hardware) StdoutLine: {'line': b'Test project /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware\n'}
+[0.027266] (task_clb_hardware) StdoutLine: {'line': b'Constructing a list of tests\n'}
+[0.027477] (task_clb_hardware) StdoutLine: {'line': b'Done constructing a list of tests\n'}
+[0.027524] (task_clb_hardware) StdoutLine: {'line': b'Updating test list for fixtures\n'}
+[0.027569] (task_clb_hardware) StdoutLine: {'line': b'Added 0 tests to meet fixture requirements\n'}
+[0.027612] (task_clb_hardware) StdoutLine: {'line': b'Checking test dependency graph...\n'}
+[0.027655] (task_clb_hardware) StdoutLine: {'line': b'Checking test dependency graph end\n'}
+[0.028035] (task_clb_hardware) StdoutLine: {'line': b'test 1\n'}
+[0.028099] (task_clb_hardware) StdoutLine: {'line': b'    Start 1: test_task_clb_hardware\n'}
+[0.028143] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[0.028188] (task_clb_hardware) StdoutLine: {'line': b'1: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_cmake_gmock/test_task_clb_hardware.txt" "--command" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_task_clb_hardware" "--gtest_output=xml:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml"\n'}
+[0.028236] (task_clb_hardware) StdoutLine: {'line': b'1: Working Directory: /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware\n'}
+[0.028280] (task_clb_hardware) StdoutLine: {'line': b'1: Test timeout computed to be: 60\n'}
+[0.074619] (task_clb_hardware) StdoutLine: {'line': b"1: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware':\n"}
+[0.074773] (task_clb_hardware) StdoutLine: {'line': b'1:  - /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_task_clb_hardware --gtest_output=xml:/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml\n'}
+[0.089414] (task_clb_hardware) StdoutLine: {'line': b'1: [==========] Running 1 test from 1 test suite.\n'}
+[0.089584] (task_clb_hardware) StdoutLine: {'line': b'1: [----------] Global test environment set-up.\n'}
+[0.089645] (task_clb_hardware) StdoutLine: {'line': b'1: [----------] 1 test from TestHardWare\n'}
+[0.089693] (task_clb_hardware) StdoutLine: {'line': b'1: [ RUN      ] TestHardWare.load_task_clb_hardware_2dof\n'}
+[0.099816] (-) TimerEvent: {}
+[0.100597] (task_clb_hardware) StdoutLine: {'line': b"1: [INFO] [1798765922.426883875] [test_node]: Loading hardware 'HardWare2dof' \n"}
+[0.100905] (task_clb_hardware) StdoutLine: {'line': b"1: [INFO] [1798765922.427205991] [test_node]: Loaded hardware 'HardWare2dof' from plugin 'task_clb_hardware/HardWare'\n"}
+[0.100964] (task_clb_hardware) StdoutLine: {'line': b"1: [INFO] [1798765922.427254857] [test_node]: Initialize hardware 'HardWare2dof' \n"}
+[0.101018] (task_clb_hardware) StdoutLine: {'line': b"1: [WARN] [1798765922.427261702] [test_node.hardware_component.system.HardWare2dof]: Executor is not available during hardware component initialization for 'HardWare2dof'. Skipping node creation!\n"}
+[0.101066] (task_clb_hardware) StdoutLine: {'line': b"1: [INFO] [1798765922.427280226] [test_node]: Successful initialization of hardware 'HardWare2dof'\n"}
+[0.101107] (task_clb_hardware) StdoutLine: {'line': b'1: [WARN] [1798765922.427304522] [pal_statistics]: Unable to register entity state_interface.joint2/position in ros2_control, as the registry is not found. Try initializing it!\n'}
+[0.101150] (task_clb_hardware) StdoutLine: {'line': b'1: [WARN] [1798765922.427308483] [pal_statistics]: Unable to register entity state_interface.joint1/position in ros2_control, as the registry is not found. Try initializing it!\n'}
+[0.101191] (task_clb_hardware) StdoutLine: {'line': b'1: [WARN] [1798765922.427316278] [pal_statistics]: Unable to register entity command_interface.joint2/position in ros2_control, as the registry is not found. Try initializing it!\n'}
+[0.101239] (task_clb_hardware) StdoutLine: {'line': b'1: [WARN] [1798765922.427318619] [pal_statistics]: Unable to register entity command_interface.joint2/position.is_limited in ros2_control, as the registry is not found. Try initializing it!\n'}
+[0.101280] (task_clb_hardware) StdoutLine: {'line': b'1: [WARN] [1798765922.427320987] [pal_statistics]: Unable to register entity command_interface.joint1/position in ros2_control, as the registry is not found. Try initializing it!\n'}
+[0.101331] (task_clb_hardware) StdoutLine: {'line': b'1: [WARN] [1798765922.427322670] [pal_statistics]: Unable to register entity command_interface.joint1/position.is_limited in ros2_control, as the registry is not found. Try initializing it!\n'}
+[0.102396] (task_clb_hardware) StdoutLine: {'line': b'1: [       OK ] TestHardWare.load_task_clb_hardware_2dof (13 ms)\n'}
+[0.102471] (task_clb_hardware) StdoutLine: {'line': b'1: [----------] 1 test from TestHardWare (13 ms total)\n'}
+[0.102512] (task_clb_hardware) StdoutLine: {'line': b'1: \n'}
+[0.102550] (task_clb_hardware) StdoutLine: {'line': b'1: [----------] Global test environment tear-down\n'}
+[0.102660] (task_clb_hardware) StdoutLine: {'line': b'1: [==========] 1 test from 1 test suite ran. (13 ms total)\n'}
+[0.102706] (task_clb_hardware) StdoutLine: {'line': b'1: [  PASSED  ] 1 test.\n'}
+[0.199960] (-) TimerEvent: {}
+[0.207679] (task_clb_hardware) StdoutLine: {'line': b'1: -- run_test.py: return code 0\n'}
+[0.207945] (task_clb_hardware) StdoutLine: {'line': b"1: -- run_test.py: inject classname prefix into gtest result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml'\n"}
+[0.208116] (task_clb_hardware) StdoutLine: {'line': b"1: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/test_task_clb_hardware.gtest.xml'\n"}
+[0.221794] (task_clb_hardware) StdoutLine: {'line': b'1/7 Test #1: test_task_clb_hardware ...........   Passed    0.19 sec\n'}
+[0.222117] (task_clb_hardware) StdoutLine: {'line': b'test 2\n'}
+[0.222247] (task_clb_hardware) StdoutLine: {'line': b'    Start 2: copyright\n'}
+[0.222356] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[0.222469] (task_clb_hardware) StdoutLine: {'line': b'2: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_copyright/copyright.txt" "--command" "/opt/ros/jazzy/bin/ament_copyright" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml"\n'}
+[0.222588] (task_clb_hardware) StdoutLine: {'line': b'2: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware\n'}
+[0.222633] (task_clb_hardware) StdoutLine: {'line': b'2: Test timeout computed to be: 200\n'}
+[0.261383] (task_clb_hardware) StdoutLine: {'line': b"2: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':\n"}
+[0.261511] (task_clb_hardware) StdoutLine: {'line': b'2:  - /opt/ros/jazzy/bin/ament_copyright --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml\n'}
+[0.300170] (-) TimerEvent: {}
+[0.393708] (task_clb_hardware) StdoutLine: {'line': b'2: No problems found, checked 3 files\n'}
+[0.400403] (-) TimerEvent: {}
+[0.401091] (task_clb_hardware) StdoutLine: {'line': b'2: -- run_test.py: return code 0\n'}
+[0.401325] (task_clb_hardware) StdoutLine: {'line': b"2: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/copyright.xunit.xml'\n"}
+[0.406286] (task_clb_hardware) StdoutLine: {'line': b'2/7 Test #2: copyright ........................   Passed    0.18 sec\n'}
+[0.406528] (task_clb_hardware) StdoutLine: {'line': b'test 3\n'}
+[0.406653] (task_clb_hardware) StdoutLine: {'line': b'    Start 3: cppcheck\n'}
+[0.406766] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[0.406877] (task_clb_hardware) StdoutLine: {'line': b'3: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_cppcheck/cppcheck.txt" "--command" "/opt/ros/jazzy/bin/ament_cppcheck" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml" "--include_dirs" "/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include"\n'}
+[0.407001] (task_clb_hardware) StdoutLine: {'line': b'3: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware\n'}
+[0.407112] (task_clb_hardware) StdoutLine: {'line': b'3: Test timeout computed to be: 300\n'}
+[0.448929] (task_clb_hardware) StdoutLine: {'line': b"3: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':\n"}
+[0.449047] (task_clb_hardware) StdoutLine: {'line': b'3:  - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml --include_dirs /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include\n'}
+[0.494123] (task_clb_hardware) StdoutLine: {'line': b'3: cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.\n'}
+[0.500641] (-) TimerEvent: {}
+[0.500735] (task_clb_hardware) StdoutLine: {'line': b'3: -- run_test.py: return code 0\n'}
+[0.500811] (task_clb_hardware) StdoutLine: {'line': b"3: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml'\n"}
+[0.505570] (task_clb_hardware) StdoutLine: {'line': b'3/7 Test #3: cppcheck .........................   Passed    0.10 sec\n'}
+[0.505667] (task_clb_hardware) StdoutLine: {'line': b'test 4\n'}
+[0.505705] (task_clb_hardware) StdoutLine: {'line': b'    Start 4: cpplint\n'}
+[0.505740] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[0.505775] (task_clb_hardware) StdoutLine: {'line': b'4: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_cpplint/cpplint.txt" "--command" "/opt/ros/jazzy/bin/ament_cpplint" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml"\n'}
+[0.505814] (task_clb_hardware) StdoutLine: {'line': b'4: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware\n'}
+[0.505850] (task_clb_hardware) StdoutLine: {'line': b'4: Test timeout computed to be: 120\n'}
+[0.541304] (task_clb_hardware) StdoutLine: {'line': b"4: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':\n"}
+[0.541423] (task_clb_hardware) StdoutLine: {'line': b'4:  - /opt/ros/jazzy/bin/ament_cpplint --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml\n'}
+[0.600823] (-) TimerEvent: {}
+[0.614226] (task_clb_hardware) StdoutLine: {'line': b"4: Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include' argument\n"}
+[0.614424] (task_clb_hardware) StdoutLine: {'line': b'4: \n'}
+[0.614497] (task_clb_hardware) StdoutLine: {'line': b'4: Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include/task_clb_hardware/task_clb_hardware.hpp\n'}
+[0.614570] (task_clb_hardware) StdoutLine: {'line': b'4: \n'}
+[0.614637] (task_clb_hardware) StdoutLine: {'line': b"4: Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src' argument\n"}
+[0.614703] (task_clb_hardware) StdoutLine: {'line': b'4: \n'}
+[0.614767] (task_clb_hardware) StdoutLine: {'line': b'4: Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src/task_clb_hardware.cpp\n'}
+[0.614829] (task_clb_hardware) StdoutLine: {'line': b'4: \n'}
+[0.614891] (task_clb_hardware) StdoutLine: {'line': b"4: Using '--root=/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test' argument\n"}
+[0.614957] (task_clb_hardware) StdoutLine: {'line': b'4: \n'}
+[0.615031] (task_clb_hardware) StdoutLine: {'line': b'4: Done processing /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test/test_task_clb_hardware.cpp\n'}
+[0.615557] (task_clb_hardware) StdoutLine: {'line': b'4: \n'}
+[0.615642] (task_clb_hardware) StdoutLine: {'line': b'4: No problems found\n'}
+[0.620547] (task_clb_hardware) StdoutLine: {'line': b'4: -- run_test.py: return code 0\n'}
+[0.620723] (task_clb_hardware) StdoutLine: {'line': b"4: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cpplint.xunit.xml'\n"}
+[0.625690] (task_clb_hardware) StdoutLine: {'line': b'4/7 Test #4: cpplint ..........................   Passed    0.12 sec\n'}
+[0.625909] (task_clb_hardware) StdoutLine: {'line': b'test 5\n'}
+[0.626029] (task_clb_hardware) StdoutLine: {'line': b'    Start 5: lint_cmake\n'}
+[0.626124] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[0.626213] (task_clb_hardware) StdoutLine: {'line': b'5: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_lint_cmake/lint_cmake.txt" "--command" "/opt/ros/jazzy/bin/ament_lint_cmake" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml"\n'}
+[0.626318] (task_clb_hardware) StdoutLine: {'line': b'5: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware\n'}
+[0.626411] (task_clb_hardware) StdoutLine: {'line': b'5: Test timeout computed to be: 60\n'}
+[0.665717] (task_clb_hardware) StdoutLine: {'line': b"5: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':\n"}
+[0.665832] (task_clb_hardware) StdoutLine: {'line': b'5:  - /opt/ros/jazzy/bin/ament_lint_cmake --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml\n'}
+[0.701084] (-) TimerEvent: {}
+[0.709600] (task_clb_hardware) StdoutLine: {'line': b'5: \n'}
+[0.709717] (task_clb_hardware) StdoutLine: {'line': b'5: No problems found\n'}
+[0.715217] (task_clb_hardware) StdoutLine: {'line': b'5: -- run_test.py: return code 0\n'}
+[0.715343] (task_clb_hardware) StdoutLine: {'line': b"5: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/lint_cmake.xunit.xml'\n"}
+[0.720596] (task_clb_hardware) StdoutLine: {'line': b'5/7 Test #5: lint_cmake .......................   Passed    0.09 sec\n'}
+[0.720695] (task_clb_hardware) StdoutLine: {'line': b'test 6\n'}
+[0.720735] (task_clb_hardware) StdoutLine: {'line': b'    Start 6: uncrustify\n'}
+[0.720769] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[0.720803] (task_clb_hardware) StdoutLine: {'line': b'6: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_uncrustify/uncrustify.txt" "--command" "/opt/ros/jazzy/bin/ament_uncrustify" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml"\n'}
+[0.720851] (task_clb_hardware) StdoutLine: {'line': b'6: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware\n'}
+[0.720890] (task_clb_hardware) StdoutLine: {'line': b'6: Test timeout computed to be: 60\n'}
+[0.757816] (task_clb_hardware) StdoutLine: {'line': b"6: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':\n"}
+[0.757914] (task_clb_hardware) StdoutLine: {'line': b'6:  - /opt/ros/jazzy/bin/ament_uncrustify --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml\n'}
+[0.801277] (-) TimerEvent: {}
+[0.810439] (task_clb_hardware) StdoutLine: {'line': b"6: No code style divergence in file 'include/task_clb_hardware/task_clb_hardware.hpp'\n"}
+[0.810564] (task_clb_hardware) StdoutLine: {'line': b'6: \n'}
+[0.810607] (task_clb_hardware) StdoutLine: {'line': b"6: No code style divergence in file 'src/task_clb_hardware.cpp'\n"}
+[0.810644] (task_clb_hardware) StdoutLine: {'line': b'6: \n'}
+[0.810680] (task_clb_hardware) StdoutLine: {'line': b"6: No code style divergence in file 'test/test_task_clb_hardware.cpp'\n"}
+[0.810717] (task_clb_hardware) StdoutLine: {'line': b'6: \n'}
+[0.810754] (task_clb_hardware) StdoutLine: {'line': b'6: No problems found\n'}
+[0.816840] (task_clb_hardware) StdoutLine: {'line': b'6: -- run_test.py: return code 0\n'}
+[0.816943] (task_clb_hardware) StdoutLine: {'line': b"6: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/uncrustify.xunit.xml'\n"}
+[0.822417] (task_clb_hardware) StdoutLine: {'line': b'6/7 Test #6: uncrustify .......................   Passed    0.10 sec\n'}
+[0.822504] (task_clb_hardware) StdoutLine: {'line': b'test 7\n'}
+[0.822544] (task_clb_hardware) StdoutLine: {'line': b'    Start 7: xmllint\n'}
+[0.822580] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[0.822618] (task_clb_hardware) StdoutLine: {'line': b'7: Test command: /usr/bin/python3 "-u" "/opt/ros/jazzy/share/ament_cmake_test/cmake/run_test.py" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml" "--package-name" "task_clb_hardware" "--output-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/ament_xmllint/xmllint.txt" "--command" "/opt/ros/jazzy/bin/ament_xmllint" "--xunit-file" "/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml"\n'}
+[0.822665] (task_clb_hardware) StdoutLine: {'line': b'7: Working Directory: /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware\n'}
+[0.822699] (task_clb_hardware) StdoutLine: {'line': b'7: Test timeout computed to be: 60\n'}
+[0.856892] (task_clb_hardware) StdoutLine: {'line': b"7: -- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':\n"}
+[0.856998] (task_clb_hardware) StdoutLine: {'line': b'7:  - /opt/ros/jazzy/bin/ament_xmllint --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml\n'}
+[0.901351] (-) TimerEvent: {}
+[1.001785] (-) TimerEvent: {}
+[1.102461] (-) TimerEvent: {}
+[1.203140] (-) TimerEvent: {}
+[1.303515] (-) TimerEvent: {}
+[1.403966] (-) TimerEvent: {}
+[1.504558] (-) TimerEvent: {}
+[1.605082] (-) TimerEvent: {}
+[1.657233] (task_clb_hardware) StdoutLine: {'line': b"7: File 'package.xml' is valid\n"}
+[1.657452] (task_clb_hardware) StdoutLine: {'line': b'7: \n'}
+[1.657543] (task_clb_hardware) StdoutLine: {'line': b"7: File 'task_clb_hardware.xml' is valid\n"}
+[1.657621] (task_clb_hardware) StdoutLine: {'line': b'7: \n'}
+[1.657698] (task_clb_hardware) StdoutLine: {'line': b'7: No problems found\n'}
+[1.664460] (task_clb_hardware) StdoutLine: {'line': b'7: -- run_test.py: return code 0\n'}
+[1.664616] (task_clb_hardware) StdoutLine: {'line': b"7: -- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/xmllint.xunit.xml'\n"}
+[1.669310] (task_clb_hardware) StdoutLine: {'line': b'7/7 Test #7: xmllint ..........................   Passed    0.85 sec\n'}
+[1.669615] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[1.669742] (task_clb_hardware) StdoutLine: {'line': b'\x1b[0;32m100% tests passed\x1b[0;0m, 0 tests failed\x1b[0;0m out of 7\n'}
+[1.669859] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[1.669941] (task_clb_hardware) StdoutLine: {'line': b'Label Time Summary:\n'}
+[1.670035] (task_clb_hardware) StdoutLine: {'line': b'copyright     =   0.18 sec*proc (1 test)\n'}
+[1.670113] (task_clb_hardware) StdoutLine: {'line': b'cppcheck      =   0.10 sec*proc (1 test)\n'}
+[1.670189] (task_clb_hardware) StdoutLine: {'line': b'cpplint       =   0.12 sec*proc (1 test)\n'}
+[1.670265] (task_clb_hardware) StdoutLine: {'line': b'gmock         =   0.19 sec*proc (1 test)\n'}
+[1.670340] (task_clb_hardware) StdoutLine: {'line': b'lint_cmake    =   0.09 sec*proc (1 test)\n'}
+[1.670414] (task_clb_hardware) StdoutLine: {'line': b'linter        =   1.45 sec*proc (6 tests)\n'}
+[1.670489] (task_clb_hardware) StdoutLine: {'line': b'uncrustify    =   0.10 sec*proc (1 test)\n'}
+[1.670566] (task_clb_hardware) StdoutLine: {'line': b'xmllint       =   0.85 sec*proc (1 test)\n'}
+[1.670643] (task_clb_hardware) StdoutLine: {'line': b'\n'}
+[1.670721] (task_clb_hardware) StdoutLine: {'line': b'Total Test time (real) =   1.64 sec\n'}
+[1.674904] (task_clb_hardware) CommandEnded: {'returncode': 0}
+[1.676523] (task_clb_hardware) JobEnded: {'identifier': 'task_clb_hardware', 'rc': 0}
+[1.676954] (-) EventReactorShutdown: {}

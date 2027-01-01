@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="task_clb_hardware.cpplint"
+  tests="3"
+  failures="0"
+  errors="0"
+  time="0.025"
+>
+  <testcase
+    name="/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include/task_clb_hardware/task_clb_hardware.hpp"
+    classname="task_clb_hardware.cpplint"/>
+  <testcase
+    name="/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src/task_clb_hardware.cpp"
+    classname="task_clb_hardware.cpplint"/>
+  <testcase
+    name="/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test/test_task_clb_hardware.cpp"
+    classname="task_clb_hardware.cpplint"/>
+  <system-out>Checked files:
+* /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include/task_clb_hardware/task_clb_hardware.hpp
+* /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/src/task_clb_hardware.cpp
+* /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/test/test_task_clb_hardware.cpp</system-out>
+</testsuite>

@@ -1,0 +1,3 @@
+Errors while running CTest
+Output from these tests are in: /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/Testing/Temporary/LastTest.log
+Use "--rerun-failed --output-on-failure" to re-run the failed cases verbosely.

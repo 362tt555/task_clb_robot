@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite
+  name="task_clb_hardware.copyright"
+  tests="3"
+  errors="0"
+  failures="0"
+  time="0.062"
+>
+  <testcase
+    name="include/task_clb_hardware/task_clb_hardware.hpp"
+    classname="task_clb_hardware.copyright"/>
+  <testcase
+    name="src/task_clb_hardware.cpp"
+    classname="task_clb_hardware.copyright"/>
+  <testcase
+    name="test/test_task_clb_hardware.cpp"
+    classname="task_clb_hardware.copyright"/>
+  <system-out>Checked files:
+* include/task_clb_hardware/task_clb_hardware.hpp
+* src/task_clb_hardware.cpp
+* test/test_task_clb_hardware.cpp</system-out>
+</testsuite>

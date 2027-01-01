@@ -1,0 +1,8 @@
+-- run_test.py: invoking following command in '/home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware':
+ - /opt/ros/jazzy/bin/ament_cppcheck --xunit-file /home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml --include_dirs /home/ghsa/Desktop/task_clb_robot/src/task_clb_hardware/include
+
+cppcheck 2.13.0 has known performance issues and therefore will not be used, set the AMENT_CPPCHECK_ALLOW_SLOW_VERSIONS environment variable to override this.
+
+
+-- run_test.py: return code 0
+-- run_test.py: verify result file '/home/ghsa/Desktop/task_clb_robot/build/task_clb_hardware/test_results/task_clb_hardware/cppcheck.xunit.xml'

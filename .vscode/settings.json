@@ -1,0 +1,8 @@
+{
+    "urdf-visualizer.packages": {
+        "arm5dof_description": "src/arm5dof_description"
+    },
+    "xml.downloadExternalResources.enabled": true,
+    "cmake.sourceDirectory": "/home/ghsa/Desktop/task_clb_robot/src/arm5dof_description",
+    "cmake.autoDetectSourceDirectory": false
+}
